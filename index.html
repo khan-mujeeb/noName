@@ -2,41 +2,31 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8" />
-        <link rel="icon" type="image/x-icon" href="./public/favicon.ico" />
-        <link rel="manifest" href="./public/manifest.json" />
-        <meta name="theme-color" content="#000000" />
+        <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+        <link rel="manifest" href="/manifest.json" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="theme-color" content="#080808" media="(prefers-color-scheme: dark)" />
+        <meta name="theme-color" content="#F7F5F0" media="(prefers-color-scheme: light)" />
+        <title>Mujeeb Khan — Software Engineer</title>
         <meta
             name="description"
-            content="Mujeeb Khan Personal Portfolio WebSite"
+            content="Mujeeb Khan — Software Engineer at TCS. Previously contributed to National Stock Exchange trading systems and now working on the VIL CRM project, with hands-on experience in React and Kotlin Android development."
         />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-        <title>Mujeeb Khan</title>
+        <meta property="og:title" content="Mujeeb Khan — Software Engineer" />
+        <meta
+            property="og:description"
+            content="Software Engineer at TCS with experience in NSE trading systems, VIL CRM, React web development, and Kotlin Android applications."
+        />
+        <meta property="og:type" content="website" />
+        <meta name="twitter:card" content="summary" />
+        <meta name="twitter:title" content="Mujeeb Khan — Software Engineer" />
+        <meta
+            name="twitter:description"
+            content="Software Engineer at TCS · React · Kotlin Android · Java Selenium."
+        />
     </head>
     <body>
         <div id="root"></div>
         <script type="module" src="/src/main.jsx"></script>
-        <!-- <script>
-            if ("serviceWorker" in navigator) {
-                window.addEventListener("load", () => {
-                    navigator.serviceWorker.register("./sw.js").then(
-                        function (registration) {
-                            // Registration was successful
-                            console.log(
-                                "ServiceWorker registration successful with scope: ",
-                                registration.scope
-                            );
-                        },
-                        function (err) {
-                            // registration failed :(
-                            console.log(
-                                "ServiceWorker registration failed: ",
-                                err
-                            );
-                        }
-                    );
-                });
-            }
-        </script> -->
     </body>
 </html>
